@@ -1,0 +1,66 @@
+/* Article List Styles */
+.article-list {
+  width: 100%;
+}
+
+.section-header {
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f2f2f2;
+}
+
+.trending-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  font-size: 16px;
+  color: #292929;
+}
+
+.trending-icon {
+  font-size: 18px;
+}
+
+.trending-text {
+  letter-spacing: -0.02em;
+}
+
+.search-info {
+  font-size: 14px;
+  color: #6b6b6b;
+  margin-top: 8px;
+}
+
+.articles-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+.load-more {
+  text-align: center;
+  padding: 24px 0;
+  border-top: 1px solid #f2f2f2;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .section-header {
+    margin-bottom: 24px;
+  }
+  
+  .articles-grid {
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+  
+  .trending-badge {
+    font-size: 14px;
+  }
+  
+  .trending-icon {
+    font-size: 16px;
+  }
+}
